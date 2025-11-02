@@ -1,0 +1,62 @@
+import Link from "next/link";
+import ThemeToggle from "../theme-toggle";
+
+export default function Header() {
+  return (
+    <div>
+      <nav className="bg-accent p-4">
+        <div className="flex space-x-6 justify-center">
+          <Link
+            href={"/blog"}
+            className="text-secondary hover:text-foreground transition-colors"
+          >
+            Blog
+          </Link>
+          <Link
+            href={"/about"}
+            className="text-secondary hover:text-foreground transition-colors"
+          >
+            About
+          </Link>
+          <Link
+            href={"/post"}
+            className="text-secondary hover:text-foreground transition-colors"
+          >
+            Post
+          </Link>
+          <Link
+            href={"/playground/find-play"}
+            className="text-secondary hover:text-foreground transition-colors"
+          >
+            Playground
+          </Link>
+          <Link
+            href={"/users-client-ver"}
+            className="text-secondary hover:text-foreground transition-colors"
+          >
+            Users-Client
+          </Link>
+          <Link
+            href={"/users-server-ver"}
+            className="text-secondary hover:text-foreground transition-colors"
+          >
+            Users-Server
+          </Link>
+          <Link
+            href={"/products-server-version"}
+            className="text-secondary hover:text-foreground transition-colors"
+          >
+            Products-Server
+          </Link>
+          <Link
+            href={"/products-client-version"}
+            className="text-secondary hover:text-foreground transition-colors"
+          >
+            Products-Client
+          </Link>
+        </div>
+        <ThemeToggle />
+      </nav>
+    </div>
+  );
+}
